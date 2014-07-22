@@ -2,7 +2,7 @@ Welcome to the qcircuit wiki main page! Hopefully this wiki provides useful help
 
 About
 ========
-This project was originally started by Bryan Eastin and Steven Flammia while working at the University of New Mexico, New Mexico, USA. Their contribution(s) have helped scientists within the quantum information community typeset quantum circuits in a rapid and effective manner. The entire community is indebted to them for their work.
+This project was originally started by [Bryan Eastin](http://www.beastin.name/professional/) and [Steve Flammia](https://github.com/sflammia) while working at the University of New Mexico, New Mexico, USA. Their contributions have helped scientists within the quantum information community typeset quantum circuits in a rapid and effective manner. The entire community is indebted to them for their work.
 
 Recently, students affiliated with the [Center for Quantum Information and Control](http://physics.unm.edu/CQuIC/) had the idea to "reboot" the project. With the advent of more effective means of collaboration for coding such as GitHub, as well as new graphics packages for Latex/Tex such as Tikz, we feel the time is right to begin updating qcircuit.
 
