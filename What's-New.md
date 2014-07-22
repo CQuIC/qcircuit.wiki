@@ -1,6 +1,11 @@
 # What's New
 
-(Note: Most of this text comes from the original [FAQ page](http://physics.unm.edu/CQuIC/Qcircuit/QcircuitFAQ.html).)
+(Note: Most of this text comes from the original [FAQ page](http://physics.unm.edu/CQuIC/Qcircuit/QcircuitFAQ.html). Versions older than 2.5 will need to be downloaded from the [original qcircuit site](http://physics.unm.edu/CQuIC/Qcircuit).)
+
+
+*What's new in version 2.5? (Released 07/2014)*
+
+We have re-written qcircuit as a `.sty` file to enable package functionality. Users familiar with the `.tex` file and structure will need to reread the tutorial. We introduced new options - `braket` and `qm` - for quantum mechanics purposes.
 
 *What's new in version 2? (Released 9/2011)*
 
