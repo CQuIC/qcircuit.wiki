@@ -1,4 +1,4 @@
-Partly for completeness, we have incorporated most of the original FAQ page into this project's GitHub page. It is our hope this will make it more transparent for users of `qcircuit` to get the information they require.
+Partly for completeness, we have incorporated most of the [original FAQ page](http://physics.unm.edu/CQuIC/Qcircuit/QcircuitFAQ.html) into this project's GitHub wiki pages. It is our hope this will make it more transparent for users of qcircuit to get the information they require.
 
 # Questions
 
