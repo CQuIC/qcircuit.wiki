@@ -28,4 +28,4 @@ For now, we plan to see how much of qcircuit can be rewritten "under the hood" w
 
 Workflow Management
 =====================
-This repository has three main branches: `master`, `dev`, and `pack`. The `master` branch is, as the name suggests, the most stable branch. The `dev` branch serves as a stop before the master branch. Changes should be committed to the `dev` branch first, and then, upon verifying few things break (can never get rid of all of them!), the `dev` branch can be merged into `master`. Currently, `pack` can be used to begin work in TikZ.
+This repository has two main branches: `master` and `dev`. The `master` branch is, as the name suggests, the most stable branch. The `dev` branch serves as a stop before the master branch. Changes should be committed to the `dev` branch first, and then, upon verifying few things break (can never get rid of all of them!), the `dev` branch can be merged into `master`.
